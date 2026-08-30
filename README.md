@@ -1,5 +1,78 @@
 # SYS-CPU
 
+
+# AsciiSysInfo v2.0.0 — The Retro Telemetry & Power-User Update 🚀
+
+A major feature update introducing home screen widgets, AGSL retro CRT visual shaders, network diagnostic suites, terminal process management, and dynamic audio-haptic feedback.
+
+---
+
+## 🚀 Key Highlights & New Features
+
+### 📱 Glance Home Screen Widget
+
+* **ASCII Telemetry at a Glance**: Track RAM usage, available internal storage, CPU thermal status, battery level, and system uptime directly from your launcher.
+* **Mini Braille Sparklines**: Real-time 30-second system load trend visualization using ASCII Braille characters (`⣀⣤⣶⣿`).
+* **Interactive Controls**: Instant dynamic refresh trigger (`↻ REFRESH`) and quick launcher link (`⭧ OPEN APP`).
+
+### 📺 Hardware-Accelerated AGSL CRT Shader
+
+* **Retro Visual Overlay**: Real-time barrel curvature distortion, scanlines, subtle phosphor flicker, and edge vignette (powered by AGSL on Android 13+).
+* **Terminal Aesthetics**: Classic green-phosphor and cyber-cyan visual themes across all screens.
+
+### 🌐 Network Speed & Visual Traceroute Engine
+
+* **Speed & Quality Benchmark**: Latency, jitter, download/upload throughput tests with automatic ratings for Gaming, Video Calling, and 4K Streaming.
+* **ASCII Packet Topology**: Interactive hop-by-hop traceroute node graph parsing IP targets and round-trip times in real time.
+* **Wi-Fi Telemetry**: Detailed signal strength (RSSI), link speed, frequency band, and IP configuration monitoring.
+
+### 📊 "htop" Terminal Process Explorer
+
+* **Live Process Monitor**: Terminal-style process inspection listing PID, process names, memory allocation, and CPU load snapshots.
+* **Dynamic Sorting**: Instant column sorting by PID, Name, RAM usage, or CPU load.
+
+### 🖼️ ASCII "Neofetch" System Card
+
+* **Hardware Profile Card**: Parses device SoC, kernel version, display resolution, Android version, and memory info into an ASCII logo footprint.
+* **PNG Export**: One-tap export rendering high-resolution system spec cards directly to `Pictures/AsciiSysInfo`.
+
+### 🔊 Audio-Tactile Retro Feedback Engine
+
+* **Synthesized 8-Bit Audio**: Real-time PCM square-wave and sine-wave audio synthesis for keyboard clicks and thermal threshold alarms without external audio files.
+* **Haptic Integration**: Synchronized tactile vibration pulses paired with physical button interactions.
+
+---
+
+## 🛠️ Technical Stack & Dependencies
+
+* **Language**: Kotlin 1.9+
+* **UI Framework**: Jetpack Compose & Jetpack Glance (Widgets)
+* **Graphics**: Android Graphics Shading Language (AGSL) runtime shaders
+* **Audio/Haptics**: `AudioTrack` PCM wave synthesis & `Vibrator` / `VibratorManager`
+* **Target SDK**: Android 14 (API 34)
+* **Minimum SDK**: Android 8.0 (API 26)
+
+---
+
+## 📋 Required Permissions
+
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> <!-- Wi-Fi SSID access on Android 10+ -->
+<uses-permission android:name="android.permission.VIBRATE" />
+
+```
+
+---
+
+## 📦 Installation & Setup
+
+1. Download the latest `AsciiSysInfo-v2.0.0.apk` from the **Assets** section below.
+2. Enable installation from unknown sources on your Android device if prompted.
+3. Open the app and grant network/location permissions to unlock Wi-Fi link telemetry.
+4. Add the **SysInfo Widget** to your home screen via your launcher's widget menu.
 A terminal-inspired system monitor and hardware diagnostic tool for Android. with a paper terminal /
 CRT amber aesthetic. Built with Kotlin + Jetpack Compose.
 
