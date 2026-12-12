@@ -1,5 +1,25 @@
 # SYS-CPU
 
+## Major Features in 2.5.0
+
+- **Advanced System Monitoring** — Detailed CPU, RAM, battery, thermal, storage, GPU, display, and hardware information.
+- **Htop Process Explorer** — App-level CPU and memory monitoring, process search, per-core information, and optional root-enabled system-wide process monitoring.
+- **Persistent System History** — Room-backed historical metrics with interactive graphs, configurable sampling intervals, and data retention.
+- **Battery & Thermal Analytics** — Battery drain and charging history, temperature tracking, charging sessions, thermal events, and estimated battery statistics.
+- **Network Diagnostics** — Internet speed tests, latency and packet-loss measurements, DNS lookup, connectivity diagnostics, network information, and historical test results.
+- **Sensor Explorer** — Live sensor graphs, accuracy indicators, calibration hints, detailed hardware specifications, and sensor comparison.
+- **Customizable ASCII FETCH Cards** — 32 original ASCII faces, automatic device-aware selection, animated effects, a card editor, and standalone PNG/GIF export.
+- **System Widgets** — Overview, Battery, Memory, and Network widgets with real historical data and customizable appearance.
+- **Hardware Benchmarks** — CPU, memory, and storage benchmarks with recorded results and device conditions.
+- **Gaming Session Monitor** — Track session duration, battery drain, temperature, RAM usage, and thermal behavior while gaming.
+- **Diagnostic Reports** — Export detailed system reports and shareable hardware profiles.
+- **Terminal-Inspired Themes** — CRT Amber, Paper, Mono, Cyberpunk, and Deep Black themes.
+- **Transparent Data Reporting** — Distinguishes measured, estimated, unavailable, and Android-restricted metrics instead of displaying fabricated values.
+
+
+
+
+
 
 # AsciiSysInfo v2.0.0 — The Retro Telemetry & Power-User Update 🚀
 
